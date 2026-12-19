@@ -1,5 +1,20 @@
 [
   {
+    "id": "pol_tica_chilena_825901e6_2026-12-12_2026-12-18",
+    "theme_id": "pol_tica_chilena_825901e6",
+    "theme_title": "Boletín Semanal Análisis Político en Chile",
+    "theme_label": "Política Chilena",
+    "author": "Raimundo Ibieta",
+    "periodo_inicio": "2026-12-12",
+    "periodo_fin": "2026-12-18",
+    "generado_el": "2026-12-18",
+    "noticias": 10,
+    "pdf_local": "boletines/pol_tica_chilena_825901e6_2026-12-12_2026-12-18.pdf",
+    "drive_view_link": "",
+    "drive_download_link": "",
+    "published_at": "2026-12-19T00:05:51.318395+00:00"
+  },
+  {
     "id": "pol_tica_chilena_825901e6_2026-11-28_2026-12-04",
     "theme_id": "pol_tica_chilena_825901e6",
     "theme_title": "Boletín Semanal Análisis Político en Chile",
