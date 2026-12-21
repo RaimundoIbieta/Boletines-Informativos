@@ -1,5 +1,20 @@
 [
   {
+    "id": "pae_educaci_n_chile_6ccac16a_2026-12-15_2026-12-21",
+    "theme_id": "pae_educaci_n_chile_6ccac16a",
+    "theme_title": "Inteligencia de ecosistema PAE",
+    "theme_label": "PAE / Educación Chile",
+    "author": "Raimundo Ibieta",
+    "periodo_inicio": "2026-12-15",
+    "periodo_fin": "2026-12-21",
+    "generado_el": "2026-12-21",
+    "noticias": 8,
+    "pdf_local": "boletines/pae_educaci_n_chile_6ccac16a_2026-12-15_2026-12-21.pdf",
+    "drive_view_link": "",
+    "drive_download_link": "",
+    "published_at": "2026-12-21T21:46:39.795812+00:00"
+  },
+  {
     "id": "pol_tica_chilena_825901e6_2026-12-12_2026-12-18",
     "theme_id": "pol_tica_chilena_825901e6",
     "theme_title": "Boletín Semanal Análisis Político en Chile",
